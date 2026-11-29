@@ -1,4 +1,4 @@
-#!/usr/bin/env bun
+#!/usr/bin/env node
 import { Command } from "commander";
 import { renderCommand } from "./commands/render";
 import { themesCommand } from "./commands/themes";
